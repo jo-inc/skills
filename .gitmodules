@@ -1,0 +1,6 @@
+[submodule "skills/camoufox-browser"]
+	path = skills/camoufox-browser
+	url = https://github.com/jo-inc/camoufox-browser.git
+[submodule "skills/wa-meow"]
+	path = skills/wa-meow
+	url = https://github.com/jo-inc/wa_meow.git
